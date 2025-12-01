@@ -1,0 +1,12 @@
+<h1>Customers</h1>
+<a href="{% url 'customer_create' %}">Yangi qo‘shish</a>
+
+<ul>
+{% for c in customers %}
+    <li>
+        <a href="{% url 'customer_detail' c.slug %}">
+            {{ c.company_name }}
+        </a>
+    </li>
+{% endfor %}
+</ul>

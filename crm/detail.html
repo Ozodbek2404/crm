@@ -1,0 +1,7 @@
+<h1>{{ customer.company_name }}</h1>
+
+<p>{{ customer.contact_name }}</p>
+<p>{{ customer.city }}, {{ customer.country }}</p>
+
+<a href="{% url 'customer_update' customer.slug %}">Tahrirlash</a>
+<a href="{% url 'customer_delete' customer.slug %}">O‘chirish</a>
